@@ -1,0 +1,20 @@
+h3 {
+    font-size: 50px;
+}
+
+#watch {
+    font-size: 70px;
+    margin-left: 40px;
+}
+
+button {
+    font-size: 40px;
+    margin-top: 50px;
+    padding: 20px 10px;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 1;
+    cursor: not-allowed;
+}
